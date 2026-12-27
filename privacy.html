@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Политика конфиденциальности — stanchiks</title>
+<link rel="canonical" href="https://stanchiks.github.io/channel-publisher/privacy.html">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(90%,46rem);background:#fafbf8;color:#20292a;font:1.0625rem/1.65 system-ui,-apple-system,sans-serif}
+header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.65rem 2rem;padding:1.55rem 0;font-size:.95rem}
+header{border-bottom:1px solid #cfd7d4}
+footer{border-top:1px solid #cfd7d4;margin:3rem 0 1.5rem;color:#475955}
+a{color:#006454;text-underline-offset:.2em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #11735f;outline-offset:4px}
+.brand{font-size:1.35rem;font-weight:760;text-decoration:none;letter-spacing:-.04em;color:#20292a}
+.brand:before{content:"";display:inline-block;margin-right:.55rem;border:.36em solid transparent;border-left:.58em solid #00745c;border-right:0}
+h1,h2{line-height:1.15;letter-spacing:-.035em;text-wrap:balance;overflow-wrap:anywhere}
+h1{font-size:clamp(1.75rem,5.3vw,3.35rem);margin:clamp(2rem,7vw,4rem) 0 1.2rem}
+h2{font-size:1.4rem;margin:2.2rem 0 .7rem}
+p{margin:.65rem 0}
+.lead{font-size:1.19rem;line-height:1.55;color:#405751}
+code{font-size:.92em;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./">stanchiks</a><a href="privacy.html">Конфиденциальность</a></header>
+<main>
+<h1>Политика конфиденциальности</h1>
+<p class="lead"><a href="./">stanchiks</a> использует сервисы YouTube API (YouTube Data API v3) для работы с собственными каналами разработчика. Перед подключением канала необходимо принять эту политику.</p>
+<h2>Доступ к каналу</h2>
+<p>Владелец входит в Google и подтверждает доступ к выбранному каналу через OAuth. Пароль остаётся у Google. Разрешение <code>youtube.force-ssl</code> позволяет просматривать, изменять и удалять видео, оценки, комментарии и субтитры. Приложение использует его для проверки канала, загрузки и оформления видео, управления видимостью и расписанием. Само согласие на доступ не является поручением удалить или опубликовать видео.</p>
+<h2>Какие данные нужны и зачем</h2>
+<p>Приложение получает название и идентификатор канала, сведения о загрузках, включая закрытые видео, их названия, идентификаторы, состояние обработки, видимость и даты выхода. Так оно проверяет адресата, обнаруживает возможные дубли и сверяет расписание.</p>
+<p>По поручению владельца приложение отправляет в YouTube выбранные файлы видео и обложки, заголовок, описание, теги, категорию, параметры аудитории, сведения о синтетическом контенте и настройки публикации. Обработка данных Google описана в <a href="https://policies.google.com/privacy?hl=ru">политике конфиденциальности Google</a>.</p>
+<h2>Кто обрабатывает данные</h2>
+<p>С данными работает владелец. По его прямому поручению программный помощник может запускать команды и обрабатывать необходимые результаты, например название канала, сведения о видео и статус публикации. При использовании облачного помощника эти сведения могут передаваться его провайдеру с согласия владельца. Токены и ключи остаются в локальном приложении.</p>
+<p>Использование и передача данных, полученных через Google API, подчиняются <a href="https://developers.google.com/terms/api-services-user-data-policy">правилам Google API Services User Data Policy</a>, включая требования Limited Use. Данные нужны только для описанных функций. Их нельзя продавать, использовать для рекламы, оценки кредитоспособности или обучения универсальных моделей. Доступ других людей к конкретным данным требует прямого согласия владельца, кроме случаев, необходимых для безопасности или исполнения закона.</p>
+<h2>Где и как долго хранятся данные</h2>
+<p>На компьютере владельца приложение хранит токены доступа и обновления, а также адреса сеансов загрузки в зашифрованном виде. В отдельных локальных квитанциях хранятся сведения об операции, контрольная сумма файла, идентификаторы, время и статус. Квитанции могут содержать ссылки на видео, поэтому их следует хранить в закрытом каталоге.</p>
+<p>Токены нужны, пока подключение активно и действует согласие. Владелец должен обновлять или удалять сохранённые сведения о канале и видео, полученные через API, не реже одного раза в 30 календарных дней. Это относится и к данным API в квитанциях. Обслуживание выполняется вручную.</p>
+<h2>Отзыв доступа и удаление</h2>
+<p>Чтобы отключить приложение, откройте <a href="https://security.google.com/settings/security/permissions">настройки безопасности Google</a>, выберите stanchiks и отзовите доступ. При нескольких аккаунтах повторите действие для каждого нужного аккаунта.</p>
+<p>Для удаления локальных данных владелец удаляет файлы подключения, сеансы, квитанции и копии данных API в проектах. После отзыва через Google это нужно сделать как можно скорее, максимум за 30 календарных дней. Можно также <a href="#contact">запросить удаление</a> у разработчика. Срок для такого запроса — до 7 календарных дней. Очистка локальных данных не затрагивает видео на YouTube. Управлять ими можно в YouTube Studio.</p>
+<h2>Посещение сайта</h2>
+<p>На этих страницах нет рекламы, сторонних виджетов и аналитики. Страницы не устанавливают собственные файлы cookie и не читают файлы приложения. Хостинг GitHub Pages регистрирует IP-адреса посетителей в целях безопасности. При переходе на GitHub или Google эти сайты могут использовать свои файлы cookie. Подробнее в <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">политике GitHub</a>.</p>
+<h2 id="contact">Вопросы, жалобы и запросы на удаление</h2>
+<p>Для частного обращения используйте адрес поддержки в окне согласия Google. Общий вопрос можно задать разработчику <a href="https://github.com/stanchiks/channel-publisher/issues/new">на GitHub</a>. Обращение на GitHub публичное. Не указывайте там персональные данные, пароли, коды, ключи, токены или ссылки на закрытые материалы.</p>
+<p>Используя stanchiks, вы соглашаетесь соблюдать <a href="https://www.youtube.com/t/terms">Условия использования YouTube</a>.</p>
+</main>
+<footer><span>stanchiks · 27 декабря 2026 г.</span><a href="privacy.html#contact">Связаться с разработчиком</a></footer>
+</body>
+</html>
